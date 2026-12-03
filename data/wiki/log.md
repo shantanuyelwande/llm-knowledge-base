@@ -5212,3 +5212,15 @@ Append-only log of all ingestions, queries, and maintenance operations.
 - Broken links found: 1001
 - Time: 2026-12-01 18:50:50
 
+## [2026-12-03 00:01:46] maintenance | Forward links applied
+
+- Updated: 0 article(s)
+- Broken links found: 1001
+- Time: 2026-12-03 00:01:46
+
+## [2026-12-03 00:01:49] maintenance | Forward links applied
+
+- Updated: 0 article(s)
+- Broken links found: 1001
+- Time: 2026-12-03 00:01:49
+
