@@ -5308,3 +5308,15 @@ Append-only log of all ingestions, queries, and maintenance operations.
 - Broken links found: 1001
 - Time: 2026-12-10 16:32:48
 
+## [2026-12-11 17:47:46] maintenance | Forward links applied
+
+- Updated: 0 article(s)
+- Broken links found: 1001
+- Time: 2026-12-11 17:47:46
+
+## [2026-12-11 17:47:49] maintenance | Forward links applied
+
+- Updated: 0 article(s)
+- Broken links found: 1001
+- Time: 2026-12-11 17:47:49
+
