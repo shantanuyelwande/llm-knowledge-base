@@ -5380,3 +5380,15 @@ Append-only log of all ingestions, queries, and maintenance operations.
 - Broken links found: 1001
 - Time: 2026-12-16 13:16:50
 
+## [2026-12-17 08:11:01] maintenance | Forward links applied
+
+- Updated: 0 article(s)
+- Broken links found: 1001
+- Time: 2026-12-17 08:11:01
+
+## [2026-12-17 08:11:03] maintenance | Forward links applied
+
+- Updated: 0 article(s)
+- Broken links found: 1001
+- Time: 2026-12-17 08:11:03
+
