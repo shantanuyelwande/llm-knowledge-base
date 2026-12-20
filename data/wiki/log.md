@@ -5416,3 +5416,15 @@ Append-only log of all ingestions, queries, and maintenance operations.
 - Broken links found: 1001
 - Time: 2026-12-19 07:35:01
 
+## [2026-12-20 07:44:43] maintenance | Forward links applied
+
+- Updated: 0 article(s)
+- Broken links found: 1001
+- Time: 2026-12-20 07:44:43
+
+## [2026-12-20 07:44:46] maintenance | Forward links applied
+
+- Updated: 0 article(s)
+- Broken links found: 1001
+- Time: 2026-12-20 07:44:46
+
